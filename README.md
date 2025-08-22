@@ -1,2 +1,4 @@
-# into-to-github
-My first Github repository for PLTW Computer Science
+My First Github Repository
+Name: Makenzi Hall
+Class: PLTW Computer Science
+Date: 8/22/2025
