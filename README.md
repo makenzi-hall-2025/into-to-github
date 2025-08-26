@@ -5,3 +5,6 @@
 ## Project Description
 This repository demonstrates my understanding of Github basics.
 ## What I learned
+- How to create GitHub accounts
+- README.md formatting
+- VSCode integration
